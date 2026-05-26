@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "CVScreeningAPI.Controllers.CVScreeningController",
+    "Method": "ParseOne",
+    "RelativePath": "api/cv-screening/debug/parse-one",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "File",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CVScreeningAPI.Controllers.CVScreeningController",
+    "Method": "HealthCheck",
+    "RelativePath": "api/cv-screening/health",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CVScreeningAPI.Controllers.CVScreeningController",
+    "Method": "ParseCVs",
+    "RelativePath": "api/cv-screening/parse",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Files",
+        "Type": "System.Collections.Generic.List\u00601[[Microsoft.AspNetCore.Http.IFormFile, Microsoft.AspNetCore.Http.Features, Version=9.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

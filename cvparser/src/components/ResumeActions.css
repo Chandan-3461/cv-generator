@@ -1,0 +1,64 @@
+.action-container {
+    text-align: center;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 30px 20px;
+    background: white;
+    border-radius: 16px;
+    max-width: 1100px;
+    margin: 0 auto 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e8ebed;
+}
+
+.upload-btn,
+.download-btn {
+    padding: 16px 35px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    transform: translateY(0);
+    box-shadow: 0 4px 12px rgba(0, 91, 174, 0.2);
+}
+
+.upload-btn {
+    background: #005bae;
+    color: white;
+}
+
+.upload-btn.uploaded {
+    background: #10b981 !important;
+}
+
+.upload-btn.disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.download-btn {
+    background: #005bae;
+    color: white;
+}
+
+.download-btn:disabled {
+    background: #d1d5db;
+    opacity: 0.6;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.upload-btn:hover:not(.disabled),
+.download-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 91, 174, 0.3);
+}

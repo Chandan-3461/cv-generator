@@ -1,0 +1,82 @@
+
+.education-section {
+    margin-top: 20px; /* Reduced from 30px */
+    page-break-inside: avoid;
+}
+
+.education-title {
+    color: #005bae;
+    font-size: "20px";
+    border-bottom: "3px solid #005bae";
+    padding-bottom: "10px";
+    display: "inline-block";
+    margin: 25px 0 12px 0 !important; /* Reduced: 25px 0 12px (was: 50px 0 20px) */
+    font-weight: bold;
+}
+
+.education-table-wrapper {
+    width: 100%;
+    overflow: hidden;
+}
+
+.education-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px; /* Reduced from 15px */
+    table-layout: auto;
+}
+
+    .education-table thead tr {
+        background-color: #005bae;
+        color: white;
+        text-align: left;
+    }
+
+    .education-table th,
+    .education-table td {
+        padding: 8px 10px; /* Reduced from 10px */
+        border: 1px solid #ddd;
+        font-size: 10.5pt; /* Slightly smaller */
+        vertical-align: top;
+        word-wrap: break-word;
+        white-space: normal;
+        line-height: 1.2; /* Added */
+    }
+
+/* READ ONLY CELLS */
+.read-only-cell {
+    background: transparent;
+    border: none;
+    font-size: 10.5pt;
+    white-space: normal;
+}
+
+/* YEAR INPUT */
+.education-input {
+    width: 100%;
+    font-size: 10.5pt;
+    padding: 4px 6px; /* Reduced from 6px 8px */
+    border: 1px solid #bfc6d6;
+    border-radius: 4px;
+    outline: none;
+    background: transparent;
+    box-sizing: border-box;
+    line-height: 1.2; /* Added */
+}
+
+/* PRINT STYLING */
+@media print {
+    .education-input {
+        border: none !important;
+        outline: none !important;
+        background: transparent !important;
+    }
+
+    .education-table th,
+    .education-table td {
+        word-wrap: break-word !important;
+        white-space: normal !important;
+        padding: 3px 5px !important; /* Reduced for print */
+        line-height: 1 !important;
+    }
+}

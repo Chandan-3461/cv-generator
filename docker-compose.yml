@@ -1,0 +1,16 @@
+services:
+  aicv-generator:
+    image: aicv-generator-app:latest
+    container_name: aicv-generator
+    ports:
+      - "8083:8083"
+    volumes:
+      - aicv_generator_data:/app/data
+      - aicv_generator_logs:/app/logs
+    environment:
+      ASPNETCORE_URLS: "http://+:8083"
+    restart: always
+
+volumes:
+  aicv_generator_data:
+  aicv_generator_logs:

@@ -1,0 +1,275 @@
+/* ========== GLOBAL STYLES ========== */
+#resume-container {
+    line-height: 1.4 !important;
+    font-family: 'Calibri', 'Segoe UI', sans-serif;
+}
+
+ Prevent page breaks - FIXED 
+.avoid-break {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    break-before: auto !important;
+    break-after: auto !important;
+}
+
+ Keep heading with next content - FIXED 
+h2 {
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    margin-top: 20px !important;
+    margin-bottom: 8px !important;
+}
+
+     Ensure headings stay with following content - FIXED 
+    h2 + * {
+        page-break-before: avoid !important;
+        break-before: avoid !important;
+    }
+
+ Prevent orphaned content 
+#resume-container > div {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+}
+
+ Keep sections together 
+div[style*="gridTemplateColumns"] {
+    page-break-before: avoid !important;
+    break-before: avoid !important;
+}
+
+ ========== EXPERIENCE STYLES ========== 
+.exp-input {
+    border: 1px solid #bfc6d6;
+    padding: 4px 6px;
+    border-radius: 4px;
+    font-size: 10.5pt;
+    width: 100%;
+    outline: none;
+    background: #fff;
+}
+
+.exp-company {
+    font-weight: bold;
+    color: #005bae;
+    font-size: 16px;
+}
+
+.meta-input {
+    width: auto;
+    min-width: 100px;
+    margin-right: 4px;
+}
+
+.exp-meta {
+    font-style: italic;
+    color: #555;
+    margin: 0 0 8px 0;
+    font-size: 10.5pt;
+}
+
+.exp-points {
+    margin: 8px 0 0 18px;
+    padding-left: 0;
+}
+
+    .exp-points li {
+        list-style-type: disc;
+        margin-bottom: 4px;
+        line-height: 1.3;
+    }
+
+.point-input {
+    width: 100%;
+}
+
+ Experience items spacing 
+.experience-item {
+    margin-bottom: 20px !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+}
+
+ Project items spacing 
+.project-item {
+    margin-bottom: 15px !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+}
+
+ Skill items 
+.skill-item {
+    margin: 1px 0;
+}
+
+ Education section 
+.education-table {
+    margin-top: 8px !important;
+}
+
+ ========== PDF SPECIFIC STYLES - FIXED ========== 
+@media print {
+     Reset all margins and padding 
+    body, html {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 210mm !important;
+        height: 297mm !important;
+    }
+
+    #resume-container {
+        width: 210mm !important;
+        margin: 0 auto !important;
+        padding: 10mm 15mm !important;
+        box-shadow: none !important;
+        border: none !important;
+        font-size: 9.5pt !important;
+        line-height: 1.3 !important;
+        min-height: 297mm !important;
+        page-break-inside: avoid !important;
+        orphans: 3 !important;
+        widows: 3 !important;
+    }
+
+     Fix table overflow for PDF 
+    table {
+        width: 100% !important;
+        max-width: 100% !important;
+        table-layout: fixed !important;
+        border-collapse: collapse !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+        font-size: 9pt !important;
+        margin-top: 5px !important;
+        margin-bottom: 5px !important;
+    }
+
+    th,
+    td {
+        padding: 3px 5px !important;
+        border: 1px solid #ddd !important;
+        word-break: break-word !important;
+        overflow-wrap: break-word !important;
+        font-size: 9pt !important;
+        line-height: 1.2 !important;
+    }
+
+     Adjust table header 
+    thead th {
+        background-color: #005bae !important;
+        color: white !important;
+        font-weight: bold !important;
+        font-size: 9.5pt !important;
+        padding: 4px !important;
+    }
+
+     Reduce spacing for PDF 
+    h2 {
+        font-size: 11pt !important;
+        margin-top: 15px !important;
+        margin-bottom: 6px !important;
+        padding-bottom: 4px !important;
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+    }
+
+     Adjust skill grid for PDF 
+    div[style*="gridTemplateColumns"] {
+        grid-template-columns: repeat(4, 1fr) !important;
+        gap: 4px !important;
+        margin-top: 5px !important;
+        margin-bottom: 10px !important;
+    }
+
+     Hide edit buttons in PDF 
+    .edit-only {
+        display: none !important;
+    }
+
+     Ensure no content gets cut 
+    * {
+        overflow: hidden !important;
+        max-height: none !important;
+    }
+
+     Reduce spacing in print 
+    .experience-item {
+        margin-bottom: 12px !important;
+        padding-bottom: 0 !important;
+    }
+
+    .project-item {
+        margin-bottom: 10px !important;
+        padding-bottom: 0 !important;
+    }
+
+    .exp-points li {
+        margin-bottom: 2px !important;
+        line-height: 1.2 !important;
+    }
+
+     Education table in print 
+    .education-table {
+        margin-top: 5px !important;
+        margin-bottom: 5px !important;
+    }
+
+        .education-table td,
+        .education-table th {
+            padding: 2px 4px !important;
+            line-height: 1.2 !important;
+        }
+
+     Force sections to stay together 
+    .avoid-break {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+        margin-bottom: 8px !important;
+    }
+
+     Fix for textareas in print 
+    textarea {
+        border: none !important;
+        background: transparent !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        line-height: inherit !important;
+    }
+
+     Header spacing 
+    div[style*="margin: -20mm"] {
+        margin: -10mm -15mm 15px -15mm !important;
+        padding: 20px 30px !important;
+    }
+
+     Remove any extra spacing 
+    br {
+        line-height: 0 !important;
+        height: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+}
+
+ ========== BROWSER STYLES ========== 
+@media screen {
+    #resume-container {
+        line-height: 1.4;
+    }
+
+    .experience-item {
+        margin-bottom: 18px;
+    }
+
+    .project-item {
+        margin-bottom: 16px;
+    }
+
+    h2 {
+        margin-top: 25px;
+        margin-bottom: 10px;
+    }
+}
+
